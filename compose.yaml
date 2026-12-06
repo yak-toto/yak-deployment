@@ -17,7 +17,7 @@ services:
       retries: 5
 
   yak-server:
-    image: ghcr.io/yak-toto/yak-server:0.99.1-world_cup_2026@sha256:c391117511a216aff49595ea50dd09beccfd7c87dfc427b6ad62940e221d3063
+    image: ghcr.io/yak-toto/yak-server:0.99.2-world_cup_2026@sha256:2e50a732d355d623e4ce8cffe290bc1fe8f5e6fa44e9e2afb034a665c4395f12
     container_name: yak-server
     restart: unless-stopped
     environment:
@@ -59,7 +59,7 @@ services:
         max-file: "3"
 
   yak-display:
-    image: ghcr.io/yak-toto/yak-display:0.25.0@sha256:8b4cf6ce20f12caaa9c665c562d087276194ed52b764f6c8b10ae2cd22188543
+    image: ghcr.io/yak-toto/yak-display:0.25.1@sha256:b950eb7bdaf46c57e0272f67e186b1721ad4d31cff8ac9942c86c9e9569ca77e
     container_name: yak-display
     restart: unless-stopped
     volumes:
